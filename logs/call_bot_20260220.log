@@ -1,0 +1,262 @@
+2026-02-20 14:39:35,748 - call_bot - ERROR - Failed to initialize TTS engine: No module named 'pywintypes'
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\__init__.py", line 22, in init
+    eng = _activeEngines[driverName]
+          ~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\weakref.py", line 136, in __getitem__
+    o = self.data[key]()
+        ~~~~~~~~~^^^^^
+KeyError: None
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\realcallbot\voice\tts.py", line 12, in <module>
+    engine = pyttsx3.init()
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\__init__.py", line 24, in init
+    eng = Engine(driverName, debug)
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\engine.py", line 59, in __init__
+    self.proxy = driver.DriverProxy(weakref.proxy(self), self.driver_name, debug)
+                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\driver.py", line 41, in __init__
+    self._module = importlib.import_module(f"pyttsx3.drivers.{driverName}")
+                   ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\drivers\sapi5.py", line 20, in <module>
+    import pythoncom
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pythoncom.py", line 2, in <module>
+    import pywintypes
+ModuleNotFoundError: No module named 'pywintypes'
+2026-02-20 14:39:44,292 - call_bot - ERROR - Failed to initialize TTS engine: No module named 'pywintypes'
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\__init__.py", line 22, in init
+    eng = _activeEngines[driverName]
+          ~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\weakref.py", line 136, in __getitem__
+    o = self.data[key]()
+        ~~~~~~~~~^^^^^
+KeyError: None
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\realcallbot\voice\tts.py", line 12, in <module>
+    engine = pyttsx3.init()
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\__init__.py", line 24, in init
+    eng = Engine(driverName, debug)
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\engine.py", line 59, in __init__
+    self.proxy = driver.DriverProxy(weakref.proxy(self), self.driver_name, debug)
+                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\driver.py", line 41, in __init__
+    self._module = importlib.import_module(f"pyttsx3.drivers.{driverName}")
+                   ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\drivers\sapi5.py", line 20, in <module>
+    import pythoncom
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pythoncom.py", line 2, in <module>
+    import pywintypes
+ModuleNotFoundError: No module named 'pywintypes'
+2026-02-20 14:40:51,832 - call_bot - ERROR - Failed to initialize TTS engine: No module named 'pywintypes'
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\__init__.py", line 22, in init
+    eng = _activeEngines[driverName]
+          ~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\weakref.py", line 136, in __getitem__
+    o = self.data[key]()
+        ~~~~~~~~~^^^^^
+KeyError: None
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\realcallbot\voice\tts.py", line 12, in <module>
+    engine = pyttsx3.init()
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\__init__.py", line 24, in init
+    eng = Engine(driverName, debug)
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\engine.py", line 59, in __init__
+    self.proxy = driver.DriverProxy(weakref.proxy(self), self.driver_name, debug)
+                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\driver.py", line 41, in __init__
+    self._module = importlib.import_module(f"pyttsx3.drivers.{driverName}")
+                   ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\drivers\sapi5.py", line 20, in <module>
+    import pythoncom
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pythoncom.py", line 2, in <module>
+    import pywintypes
+ModuleNotFoundError: No module named 'pywintypes'
+2026-02-20 14:40:58,974 - call_bot - ERROR - Failed to initialize TTS engine: No module named 'pywintypes'
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\__init__.py", line 22, in init
+    eng = _activeEngines[driverName]
+          ~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\weakref.py", line 136, in __getitem__
+    o = self.data[key]()
+        ~~~~~~~~~^^^^^
+KeyError: None
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\realcallbot\voice\tts.py", line 12, in <module>
+    engine = pyttsx3.init()
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\__init__.py", line 24, in init
+    eng = Engine(driverName, debug)
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\engine.py", line 59, in __init__
+    self.proxy = driver.DriverProxy(weakref.proxy(self), self.driver_name, debug)
+                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\driver.py", line 41, in __init__
+    self._module = importlib.import_module(f"pyttsx3.drivers.{driverName}")
+                   ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\drivers\sapi5.py", line 20, in <module>
+    import pythoncom
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pythoncom.py", line 2, in <module>
+    import pywintypes
+ModuleNotFoundError: No module named 'pywintypes'
+2026-02-20 14:41:04,024 - call_bot - ERROR - Failed to initialize TTS engine: No module named 'pywintypes'
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\__init__.py", line 22, in init
+    eng = _activeEngines[driverName]
+          ~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\weakref.py", line 136, in __getitem__
+    o = self.data[key]()
+        ~~~~~~~~~^^^^^
+KeyError: None
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\realcallbot\voice\tts.py", line 12, in <module>
+    engine = pyttsx3.init()
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\__init__.py", line 24, in init
+    eng = Engine(driverName, debug)
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\engine.py", line 59, in __init__
+    self.proxy = driver.DriverProxy(weakref.proxy(self), self.driver_name, debug)
+                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\driver.py", line 41, in __init__
+    self._module = importlib.import_module(f"pyttsx3.drivers.{driverName}")
+                   ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\drivers\sapi5.py", line 20, in <module>
+    import pythoncom
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pythoncom.py", line 2, in <module>
+    import pywintypes
+ModuleNotFoundError: No module named 'pywintypes'
+2026-02-20 14:41:13,246 - call_bot - ERROR - Failed to initialize TTS engine: No module named 'pywintypes'
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\__init__.py", line 22, in init
+    eng = _activeEngines[driverName]
+          ~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\weakref.py", line 136, in __getitem__
+    o = self.data[key]()
+        ~~~~~~~~~^^^^^
+KeyError: None
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\realcallbot\voice\tts.py", line 12, in <module>
+    engine = pyttsx3.init()
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\__init__.py", line 24, in init
+    eng = Engine(driverName, debug)
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\engine.py", line 59, in __init__
+    self.proxy = driver.DriverProxy(weakref.proxy(self), self.driver_name, debug)
+                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\driver.py", line 41, in __init__
+    self._module = importlib.import_module(f"pyttsx3.drivers.{driverName}")
+                   ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\drivers\sapi5.py", line 20, in <module>
+    import pythoncom
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pythoncom.py", line 2, in <module>
+    import pywintypes
+ModuleNotFoundError: No module named 'pywintypes'
+2026-02-20 14:41:19,874 - call_bot - ERROR - Failed to initialize TTS engine: No module named 'pywintypes'
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\__init__.py", line 22, in init
+    eng = _activeEngines[driverName]
+          ~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\weakref.py", line 136, in __getitem__
+    o = self.data[key]()
+        ~~~~~~~~~^^^^^
+KeyError: None
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\realcallbot\voice\tts.py", line 12, in <module>
+    engine = pyttsx3.init()
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\__init__.py", line 24, in init
+    eng = Engine(driverName, debug)
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\engine.py", line 59, in __init__
+    self.proxy = driver.DriverProxy(weakref.proxy(self), self.driver_name, debug)
+                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\driver.py", line 41, in __init__
+    self._module = importlib.import_module(f"pyttsx3.drivers.{driverName}")
+                   ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pyttsx3\drivers\sapi5.py", line 20, in <module>
+    import pythoncom
+  File "C:\Users\HP\Desktop\realcallbot\venv\Lib\site-packages\pythoncom.py", line 2, in <module>
+    import pywintypes
+ModuleNotFoundError: No module named 'pywintypes'
+2026-02-20 14:48:21,667 - call_bot - INFO - TTS engine initialized successfully
+2026-02-20 14:48:53,911 - call_bot - INFO - TTS engine initialized successfully
+2026-02-20 14:49:03,515 - call_bot - INFO - TTS engine initialized successfully
